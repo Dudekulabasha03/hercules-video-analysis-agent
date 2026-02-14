@@ -60,7 +60,7 @@ This agent detects deviations where planned steps were skipped, altered, or not 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/hercules-video-analysis-agent.git
+git clone https://github.com/Dudekulabasha03/hercules-video-analysis-agent.git
 cd hercules-video-analysis-agent
 
 # Create virtual environment
