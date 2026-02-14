@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "generated_at": "2026-02-13T02:49:02.135182",
+    "agent_version": "1.0.0",
+    "planning_log": "C:\\Users\\h\\Documents\\hercules-video-analysis-agent\\sample_inputs\\hercules_logs\\agent_inner_logs.json",
+    "video_files": [
+      "C:\\Users\\h\\Documents\\hercules-video-analysis-agent\\sample_inputs\\hercules_logs\\video.webm"
+    ],
+    "test_output": "C:\\Users\\h\\Documents\\hercules-video-analysis-agent\\sample_inputs\\hercules_logs\\test_result.xml"
+  },
+  "summary": {
+    "total_steps": 10,
+    "observed_steps": 7,
+    "missing_steps": 0,
+    "altered_steps": 3,
+    "inconsistent_steps": 0,
+    "accuracy": 0.7,
+    "deviation_rate": 0.3,
+    "consistency_score": 0.35,
+    "order_drift_detected": false,
+    "overall_result": "deviations_detected"
+  },
+  "deviations": [
+    {
+      "step_number": 1,
+      "description": "Navigate to the Wrangler website at https://wrangler.in.",
+      "action": "navigate",
+      "target": "Wrangler website at https://wrangler.in.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": 12.0,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": "outputs\\evidence\\frame_12.00s.png"
+    },
+    {
+      "step_number": 2,
+      "description": "Validate that the homepage loads successfully and is ready for interaction.",
+      "action": "validate",
+      "target": "that the homepage loads successfully and is ready for interaction.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 3,
+      "description": "Locate and click on the Search icon to activate the search bar.",
+      "action": "locate",
+      "target": "and click on the Search icon to activate the search bar.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 4,
+      "description": "Validate that the search bar is visible and ready for input.",
+      "action": "validate",
+      "target": "that the search bar is visible and ready for input.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 5,
+      "description": "Enter the text 'Rainbow sweater' into the search bar.",
+      "action": "enter_text",
+      "target": "text 'Rainbow sweater' into the search bar.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 6,
+      "description": "Validate that the search results are updated based on the entered text.",
+      "action": "validate",
+      "target": "that the search results are updated based on the entered text.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 7,
+      "description": "Locate the Neck filter section and select the 'Turtle Neck' filter.",
+      "action": "locate",
+      "target": "the Neck filter section and select the 'Turtle Neck' filter.",
+      "status": "altered",
+      "confidence": 0.95,
+      "timestamp": null,
+      "notes": "Step failed: The required 'Turtle Neck' filter is not available in the current filter options, so the filter cann",
+      "evidence_path": null
+    },
+    {
+      "step_number": 8,
+      "description": "Validate that the filter is applied and the results are updated accordingly.",
+      "action": "validate",
+      "target": "that the filter is applied and the results are updated accordingly.",
+      "status": "altered",
+      "confidence": 0.95,
+      "timestamp": null,
+      "notes": "Step failed: The required 'Turtle Neck' filter is not available in the current filter options, so the filter cann",
+      "evidence_path": null
+    },
+    {
+      "step_number": 9,
+      "description": "Assert that only one product is displayed as the result, regardless of the product type.",
+      "action": "verify",
+      "target": "that only one product is displayed as the result, regardless of the product type.",
+      "status": "observed",
+      "confidence": 0.98,
+      "timestamp": null,
+      "notes": "Step completed: COMPLETED_SUCCESSFULLY",
+      "evidence_path": null
+    },
+    {
+      "step_number": 10,
+      "description": "Final assertion: Confirm that the displayed product(s) match the search and filter criteria.",
+      "action": "final",
+      "target": "assertion: Confirm that the displayed product(s) match the search and filter criteria.",
+      "status": "altered",
+      "confidence": 0.95,
+      "timestamp": null,
+      "notes": "Step failed: The required 'Turtle Neck' filter is not available in the current filter options, so the filter cann",
+      "evidence_path": null
+    }
+  ],
+  "test_results": {
+    "overall_status": "failed",
+    "passed": 0,
+    "failed": 1,
+    "total": 1
+  },
+  "video_analysis": {
+    "total_duration": 108.96,
+    "observations_count": 2
+  },
+  "order_drift": []
+}

@@ -1,0 +1,39 @@
+================================================================================
+HERCULES VIDEO DEVIATION ANALYSIS REPORT
+================================================================================
+Generated: 2026-02-13 02:49:02
+
+--------------------------------------------------------------------------------
+SUMMARY
+--------------------------------------------------------------------------------
+Total Steps:        10
+Observed:           7
+Missing:            0
+Altered:            3
+Inconsistent:       0
+
+Accuracy:           70.0%
+Deviation Rate:     30.0%
+Consistency Score:  35.0%
+
+
+--------------------------------------------------------------------------------
+STEP DEVIATIONS
+--------------------------------------------------------------------------------
+
+Step   Description                         Status       Confidence Notes
+----------------------------------------------------------------------------------------------------
+1      Navigate to the Wrangler website    ✅ Observed   98%        @12.0s Step completed: COMPLETED_SUCC
+2      Validate that the homepage loads    ✅ Observed   98%        Step completed: COMPLETED_SUCC
+3      Locate and click on the Search ic   ✅ Observed   98%        Step completed: COMPLETED_SUCC
+4      Validate that the search bar is v   ✅ Observed   98%        Step completed: COMPLETED_SUCC
+5      Enter the text 'Rainbow sweater'    ✅ Observed   98%        Step completed: COMPLETED_SUCC
+6      Validate that the search results    ✅ Observed   98%        Step completed: COMPLETED_SUCC
+7      Locate the Neck filter section an   ⚠️ Altered   95%        Step failed: The required 'Tur
+8      Validate that the filter is appli   ⚠️ Altered   95%        Step failed: The required 'Tur
+9      Assert that only one product is d   ✅ Observed   98%        Step completed: COMPLETED_SUCC
+10     Final assertion: Confirm that the   ⚠️ Altered   95%        Step failed: The required 'Tur
+
+--------------------------------------------------------------------------------
+❌ RESULT: 3 deviation(s) detected.
+--------------------------------------------------------------------------------

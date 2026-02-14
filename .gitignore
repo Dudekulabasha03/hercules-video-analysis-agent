@@ -60,12 +60,11 @@ env/
 *~
 
 # Project specific
-outputs/
-!outputs/.gitkeep
+# outputs/  # Keeping sample outputs for reference
 *.mp4
 *.avi
 *.mov
-*.webm
+# *.webm  # Keeping sample webm for testing
 
 # Environment variables
 .env
