@@ -1,0 +1,28 @@
+# Hercules Video Deviation Analysis Agent Dependencies
+
+# Core Framework
+langchain>=0.1.0
+langgraph>=0.0.20
+
+# Video Processing
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+
+# OCR
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# XML/HTML Parsing
+lxml>=4.9.0
+
+# Data Processing
+numpy>=1.24.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# LLM (optional, for enhanced analysis)
+openai>=1.0.0
+
+# Typing
+typing-extensions>=4.8.0
